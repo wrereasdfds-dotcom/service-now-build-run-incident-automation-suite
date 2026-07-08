@@ -1,0 +1,24 @@
+{
+  "name": "servicenow-build-run-incident-automation-suite",
+  "version": "1.0.0",
+  "description": "GitHub-ready ServiceNow Build & Run portfolio project for incident automation, escalation, REST diagnostics and ATF strategy.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/demo.js"
+  },
+  "keywords": [
+    "servicenow",
+    "itsm",
+    "incident-management",
+    "business-rules",
+    "script-includes",
+    "atf",
+    "build-run"
+  ],
+  "author": "Achraf Karzit",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  }
+}

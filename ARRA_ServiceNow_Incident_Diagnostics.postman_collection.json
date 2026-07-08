@@ -1,0 +1,23 @@
+{
+  "info": {
+    "name": "ARRA ServiceNow Incident Diagnostics",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get incident diagnostics",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Accept", "value": "application/json" }
+        ],
+        "url": {
+          "raw": "https://{{instance}}.service-now.com/api/x_arra/incident_ops/v1/incident/INC0010023/diagnostics",
+          "protocol": "https",
+          "host": ["{{instance}}", "service-now", "com"],
+          "path": ["api", "x_arra", "incident_ops", "v1", "incident", "INC0010023", "diagnostics"]
+        }
+      }
+    }
+  ]
+}
